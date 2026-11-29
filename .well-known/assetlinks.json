@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.lucasmoorwen.throwtheball",
+      "sha256_cert_fingerprints": [
+        "D3:70:A0:4E:FC:97:D6:B1:C9:B4:BA:0C:32:70:CB:B3:68:54:26:D2:54:B9:5A:F4:CD:24:DC:CF:22:B2:42:E6"
+      ]
+    }
+  }
+]
